@@ -1,0 +1,176 @@
+:root {
+    --navy: #263c5a;
+    --blue: #5278b8;
+    --light-blue: #eaf1fc;
+    --background: #f4f7fc;
+    --white: #ffffff;
+    --text: #29364a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background) !important;
+    color: var(--text) !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    margin: 0;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body nav.navbar {
+    background-color: var(--navy) !important;
+    padding: 18px 25px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 15px;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+body nav.navbar a {
+    color: white !important;
+    text-decoration: none !important;
+    padding: 10px 18px !important;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body nav.navbar a:hover {
+    background-color: var(--blue) !important;
+    color: white !important;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+p {
+    color: var(--text);
+}
+
+body .container {
+    background-color: white !important;
+    border-radius: 18px !important;
+    padding: 35px !important;
+    margin-top: 40px !important;
+    margin-bottom: 40px !important;
+    box-shadow: 0 8px 25px rgba(38,60,90,0.10);
+}
+
+body .container .container {
+    background-color: var(--light-blue) !important;
+    box-shadow: none !important;
+    border: 1px solid #d5e1f3;
+    border-radius: 14px !important;
+}
+
+input[type="text"],
+.form-control,
+.form-select,
+select {
+    background-color: white !important;
+    border: 1px solid #ccd7e8 !important;
+    border-radius: 10px !important;
+    padding: 12px 15px !important;
+    color: var(--text) !important;
+}
+
+input[type="text"]:focus,
+.form-control:focus,
+.form-select:focus,
+select:focus {
+    border-color: var(--blue) !important;
+    box-shadow: 0 0 0 4px rgba(82,120,184,0.15) !important;
+    outline: none;
+}
+
+body input[type="button"],
+body button,
+body .btn {
+    background-color: var(--blue) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 12px 25px !important;
+    font-weight: 600 !important;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body input[type="button"]:hover,
+body button:hover,
+body .btn:hover {
+    background-color: var(--navy) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+#display,
+#display1,
+#members {
+    background-color: var(--light-blue) !important;
+    color: var(--navy) !important;
+    border: 1px solid #d5e1f3;
+    border-radius: 14px !important;
+    padding: 20px !important;
+    margin-top: 25px;
+    overflow-wrap: break-word;
+}
+
+#display1 {
+    font-size: 28px !important;
+    font-weight: 700;
+    text-align: center;
+}
+
+body footer {
+    background-color: var(--navy) !important;
+    color: white !important;
+    padding: 18px !important;
+    text-align: center;
+    margin-top: auto !important;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    body nav.navbar {
+        padding: 12px !important;
+        gap: 5px;
+    }
+
+    body nav.navbar a {
+        padding: 8px 12px !important;
+        font-size: 14px;
+    }
+
+    body .container {
+        padding: 20px !important;
+        margin-top: 25px !important;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    body input[type="button"] {
+        width: 100%;
+    }
+}
+
+body footer.mt-5 {
+    margin-top: auto !important;
+}
+
+
